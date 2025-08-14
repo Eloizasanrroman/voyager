@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agência de Viagens - Destinos</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: rgb(218, 226, 232);
+      font-family: cursive;
+      color: rgb(72, 93, 131);
+    }
+
+    header {
+      background-color: rgb(136, 182, 226);
+      color: rgb(255, 255, 255);
+      text-align: center;
+      padding: 20px;
+    }
+
+    header h1 {
+      font-size: 40px;
+      margin: 0;
+    }
+
+    header p {
+      font-size: 20px;
+      margin: 5px 0 0;
+    }
+
+    main {
+      padding: 30px;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 28px;
+      margin-bottom: 30px;
+      color: rgb(32, 66, 107);
+    }
+
+    .grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .destino {
+      background-color: rgb(255, 255, 255);
+      border-radius: 5px;
+      padding: 10px;
+      width: 240px;
+      color: white;
+    }
+
+    .destino img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 5px;
+      margin-bottom: 5px;
+    }
+
+    .destino h3 {
+      text-align: center;
+      margin: 10px 0;
+    }
+
+    .detalhes {
+      text-align: left;
+      margin: 4px 0 4px 8px;
+      color: rgb(27, 52, 77);
+    }
+
+    .anterior {
+      text-align: left;
+      margin: 4px 0 4px 8px;
+      color: rgb(27, 52, 77);
+      text-decoration: line-through;
+      font-size: 16px;
+    }
+
+    .preco {
+      text-align: left;
+      margin: 4px 0 4px 8px;
+      color: rgb(27, 52, 77);
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+
+    .saiba {
+      display: inline-block;
+      margin: 10px 0 0 8px;
+      padding: 6px 12px;
+      background-color: rgb(98, 148, 189);
+      color: rgb(255, 255, 255);
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      background-color: rgb(109, 162, 216);
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>VOYAGE</h1>
+    <p>Agência de Viagens</p>
+  </header>
+
+  <main>
+    <h2>Pacotes promocionais para os melhores destinos</h2>
+
+    <div class="grid">
+      <div class="destino">
+        <img src="dubai2.PNG" alt="Dubai">
+        <h3>Dubai</h3>
+        <p class="detalhes">Voo + hospedagem</p>
+        <p class="detalhes">10 dias / 9 noites</p>
+        <p class="anterior">R$ 7.500</p>
+        <p class="preco">R$ 5.200</p>
+        <p class="detalhes">Por pessoa</p>
+        <a href="dubai.html" class="saiba">Saiba Mais</a>
+      </div>
+
+      <div class="destino">
+        <img src="londres2.PNG" alt="Londres">
+        <h3>Londres</h3>
+        <p class="detalhes">Voo + hospedagem</p>
+        <p class="detalhes">10 dias / 9 noites</p>
+        <p class="anterior">R$ 9.200</p>
+        <p class="preco">R$ 6.800</p>
+        <p class="detalhes">Por pessoa</p>
+        <a href="londres.html" class="saiba">Saiba Mais</a>
+      </div>
+
+      <div class="destino">
+        <img src="grecia2.PNG" alt="Grécia">
+        <h3>Grécia</h3>
+        <p class="detalhes">Voo + hospedagem</p>
+        <p class="detalhes">10 dias / 9 noites</p>
+        <p class="anterior">R$ 6.300</p>
+        <p class="preco">R$ 4.900</p>
+        <p class="detalhes">Por pessoa</p>
+        <a href="grecia.html" class="saiba">Saiba Mais</a>
+      </div>
+
+      <div class="destino">
+        <img src="brasil2.PNG" alt="Brasil">
+        <h3>Brasil</h3>
+        <p class="detalhes">Voo + hospedagem</p>
+        <p class="detalhes">10 dias / 9 noites</p>
+        <p class="anterior">R$ 3.400</p>
+        <p class="preco">R$ 2.100</p>
+        <p class="detalhes">Por pessoa</p>
+        <a href="Brasil.html" class="saiba">Saiba Mais</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 VOYAGE. Todos os direitos reservados.
+  </footer>
+</body>
+</html>
+
